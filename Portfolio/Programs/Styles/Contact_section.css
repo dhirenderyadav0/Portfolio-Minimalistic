@@ -1,0 +1,109 @@
+.contact-section {
+    padding: 1px 32px;
+    background-color: inherit;
+    color: #ccc;
+}
+.contant {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.section-title {
+    font-size: 24px;
+    color: #ffffff;
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.section-title::after {
+    contain: "";
+    display: inline-block;
+    width: 100px;
+    height: 2px;
+    background-color: #c085fd;
+    margin-left: 10px;
+    vertical-align: middle;
+    align-items: center;
+}
+
+.hashtag {
+    color: #c085fd;
+}
+
+.contact-left p {
+    line-height: 1.6;   
+    font-size: 16px; 
+    color: #ccc;
+}
+
+.contact-box {
+    border: 1px solid #ccc;
+    padding: 16px;
+    max-width: 220px;
+    background-color: transparent;
+}
+
+.box-title {
+    margin-bottom: 16px;
+    font-weight: bold;
+    color: white;
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12.8px; 
+    font-size: 14.4px; 
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+}
+
+
+
+
+.links,
+.dropdown,
+.logo,
+.hero-text h1,
+.hero-text p,
+.contact-btn,
+.avatar,
+.dot,
+.status-box,
+.square-boxes,
+.quote-text,
+.quote-symbol-top,
+.quote-symbol.bottom,
+.quote-author-box,
+.project_container,
+.section-header h2,
+.section-header .lines,
+.section-header a,
+.skills-title h2,
+.skills-title .line,
+.skills-visuals .box,
+.skills-visuals .skill-box-logo,
+.skills-visuals .dots_holder,
+.skill-box,
+.about-content h2,
+.about-content .intro,
+.about-content p,
+.read-more,
+.about-image img,
+.about-elements-dots,
+.contact-heading h2,
+.contact-line,
+.contact-left p,
+.contact-box .box-title,
+.contact-info,
+.site-footer .footer-content,
+.site-footer .footer-left,
+.site-footer .footer-right,
+.site-footer .copyright {
+    opacity: 0;
+}

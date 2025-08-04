@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Contacts</title>
+  <!-- Fonts and Scripts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="Styles/style.css">
+  <link rel="stylesheet" href="Styles/footer_section.css">
+  <link rel="stylesheet" href="Styles/page_layer.css">
+  <link rel="stylesheet" href="Styles/nav_section.css">
+  <link rel="stylesheet" href="Styles/Email_contact_page.css">
+  <link rel="stylesheet" href="Styles/contact-us-page.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="logo">
+      <img class="logo_img_filled" src="/Images/Logo/logo.png" alt="logo not found">
+      <p class="logo-text">Dhirender</p>
+    </div>
+    <ul class="nav-links">
+      <li class="links"><a href="Home.html"><PinkText>#</PinkText>home</a></li>
+      <li class="links"><a href="Project.html"><PinkText>#</PinkText>works</a></li>
+      <li class="links"><a href="About.html"><PinkText>#</PinkText>about-me</a></li>
+      <li class="links"><a href="contacts.html"><PinkText>#</PinkText>contacts</a></li>
+      <li class="dropdown">
+        <p class="dropbtn">EN˅</p>
+        <div class="dropdown-content">
+          <p>EN</p>
+          <p>RU</p>
+          <p>UA</p>
+        </div>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Contact Form -->
+  <div class="page page-contact-form">
+    <div class="contact-form-wrapper">
+      <div class="contact-form-container">
+        <p class="Heading">Feel free to reach out!</p>
+      </div>
+      <div class="contact-form">
+        <div class="row">
+          <input type="text" placeholder="Name" class="name-input">
+          <input type="email" placeholder="Email" class="email-input">
+        </div>
+        <input type="text" placeholder="Title" class="title-input">
+        <textarea placeholder="Message" class="message-input"></textarea>
+        <button>Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Info Section -->
+  <div class="page-page-contacts">
+    <div class="section-wrapper">
+      <div class="headingcontainer">
+        <h2 class="header-highlight">/contacts</h2>
+        <p class="subtext-muted">Who am i?</p>
+      </div>
+      <div class="data-container">
+        <p class="info-message">I'm interested in freelance opportunities. However, if you have other request or question, don’t hesitate to contact me</p>
+        <div class="card-container">
+          <div class="contact-card">
+            <p class="card-title">Support me here</p>
+            <p class="card-data">4149500120690030</p>
+          </div>
+          <div class="contact-card">
+            <p class="card-title">Message me here</p>
+            <p class="card-data"><img src="/Images/Logo/Twitter.svg" alt="" class="icon-img"> elias#1234</p>
+            <p class="card-data"><img src="/Images/Logo/Email.svg" alt="" class="icon-img"> elias@elias-dev.ml</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Social Media Icons -->
+  <div class="social-media-container">
+    <div class="linecontainer"></div>
+    <div class="medialinks">
+      <img src="/Images/Logo/Discord.svg" alt="">
+      <img src="/Images/Logo/Telegram.svg" alt="">
+      <img src="/Images/Logo/Twitter.svg" alt="">
+    </div>
+  </div>
+
+  <!-- All Media Links -->
+  <div class="page-media-links">
+    <div class="media-linkscontainer">
+      <h2 class="header-highlight" id="media-links">#all-media</h2>
+      <div class="media-links">
+        <div class="contact-links"><img src="/Images/Logo/Twitter.svg" class="twiter-image"><p> @dhirender</p></div>
+        <div class="contact-links"><img src="/Images/Logo/Twitter.svg" class="twiter-image"><p> @dhirender.myX</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="page page-footer">
+    <footer class="site-footer">
+      <hr class="footer-line" />
+      <div class="footer-content">
+        <div class="footer-left">
+          <div class="footer-email">
+            <img src="/Images/Logo/Email.svg" alt="email icon" class="icon" />
+            <strong>Dhirender</strong> &nbsp; dhirender@creator.ml
+          </div>
+          <p class="footer-role">Web designer and front-end developer</p>
+        </div>
+        <div class="footer-right">
+          <p class="media-title">Media</p>
+          <div class="media-icons">
+            <img src="/Images/Logo/Github.svg" alt="GitHub" />
+            <img src="/Images/Logo/Figma.svg" alt="Figma" />
+            <img src="/Images/Logo/Discord.svg" alt="Discord" />
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© Copyright 2025. Made by Dhirender</p>
+    </footer>
+  </div>
+
+  <!-- Message Sent Modal -->
+  <div class="MessageSend">
+    <div class="MessageSend-container">
+      <div class="MessageSend-content">
+        <p>Message Sent!</p>
+        <button class="close-button">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+   <div class="Scripts">
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollSmoother.min.js"></script>
+  <script src="JavaScript/Cursor_effect.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Contact form
+       gsap.set(".Heading, .row input, .title-input, .message-input, button", {
+  opacity: 0,
+  y: 50
+});
+
+// Create animation timeline
+gsap.to(".Heading", {
+  scrollTrigger: {
+    trigger: ".page-contact-form",
+    start: "top 80%", // adjust if needed
+  },
+  opacity: 1,
+  y: 0,
+  duration: 0.8,
+  ease: "power2.out"
+});
+
+gsap.to(".row input", {
+  scrollTrigger: {
+    trigger: ".page-contact-form",
+    start: "top 80%",
+  },
+  opacity: 1,
+  y: 0,
+  duration: 0.8,
+  ease: "power2.out",
+  stagger: 0.1
+});
+
+gsap.to(".title-input", {
+  scrollTrigger: {
+    trigger: ".page-contact-form",
+    start: "top 80%",
+  },
+  opacity: 1,
+  y: 0,
+  duration: 0.8,
+  ease: "power2.out",
+  delay: 0.2
+});
+
+gsap.to(".message-input", {
+  scrollTrigger: {
+    trigger: ".page-contact-form",
+    start: "top 80%",
+  },
+  opacity: 1,
+  y: 0,
+  duration: 0.8,
+  ease: "power2.out",
+  delay: 0.3
+});
+
+gsap.to(".contact-form button", {
+  scrollTrigger: {
+    trigger: ".page-contact-form",
+    start: "top 80%",
+  },
+  opacity: 1,
+  y: 0,
+  duration: 0.8,
+  ease: "power2.out",
+  delay: 0.4
+});
+
+      // Navigation animation
+      gsap.timeline()
+        .set([".links", ".dropdown", ".logo"], { opacity: 0, x: -50 })
+        .to([".links", ".dropdown", ".logo"], {
+          x: 0,
+          opacity: 1,
+          duration: 1,
+          delay: 0.3,
+          stagger: 0.2,
+          ease: "power2.out"
+        });
+
+      // Social Media animation
+      gsap.timeline()
+        .set(".linecontainer", { opacity: 0, height: "0px" })
+        .set(".medialinks img", { opacity: 0, scale: 0.8, y: -20 })
+        .to(".linecontainer", { opacity: 1, height: "100px", duration: 1, ease: "power2.out", delay: 0.5 })
+        .to(".medialinks img", {
+          opacity: 1,
+          scale: 1,
+          y: 0,
+          duration: 1,
+          stagger: 0.2,
+          ease: "power2.out",
+          delay: -0.5
+        });
+
+      // Contacts animation
+      gsap.timeline({ scrollTrigger: { trigger: ".page-page-contacts", start: "top 80%" } })
+        .set([".headingcontainer", ".subtext-muted"], { opacity: 0, x: -20 })
+        .set([".info-message", ".card-container", ".card-data"], { opacity: 0, y: 20 })
+        .to(".headingcontainer", { opacity: 1, x: 0, duration: 1 })
+        .to(".subtext-muted", { opacity: 1, x: 0, duration: 1 }, "<0.2")
+        .to(".info-message", { opacity: 1, y: 0, duration: 1 }, "<0.2")
+        .to(".card-container", { opacity: 1, y: 0, duration: 1 }, "<0.2")
+        .to(".card-data", { opacity: 1, y: 0, duration: 1, stagger: 0.2 });
+
+      // All media links animation
+      gsap.timeline()
+        .set("#media-links", { opacity: 0, x: -20 })
+        .set([".media-links", ".contact-links"], { opacity: 0, y: 20 })
+        .to("#media-links", { opacity: 1, x: 0, duration: 1 })
+        .to(".media-links", { opacity: 1, y: 0, duration: 1 }, "<0.2")
+        .to(".contact-links", { opacity: 1, y: 0, duration: 1, stagger: 0.2 }, "<0.2");
+
+      // Footer animation
+      gsap.timeline({ scrollTrigger: { trigger: ".site-footer", start: "top bottom" } })
+        .set([".footer-content", ".footer-left", ".footer-right", ".copyright"], { opacity: 0, x: -20 })
+        .to(".footer-content", { opacity: 1, x: 0, duration: 1 })
+        .to(".footer-left", { opacity: 1, x: 0, duration: 1 }, "<0.2")
+        .to(".footer-right", { opacity: 1, x: 0, duration: 1 }, "<0.2")
+        .to(".copyright", { opacity: 1, x: 0, duration: 1 }, "<0.2");
+
+        
+    });
+  </script>
+
+  <script>
+     // Message send functionality
+    const sendButton = document.querySelector(".contact-form button");
+    const messageSendContainer = document.querySelector(".MessageSend");
+    const closeButton = document.querySelector(".MessageSend .close-button");
+    const nameInput = document.querySelector(".name-input");
+    const emailInput = document.querySelector(".email-input");
+    const titleInput = document.querySelector(".title-input");
+    const messageInput = document.querySelector(".message-input");
+    messageIsSend = false;
+
+
+    let name = "Elone Musk";
+    let email = "elone@tesla.spaceX.grok";
+    title = "Offer for you, stupid man!";
+    message = "Your projects are just ash but you portfolio... killer. We offering you 5.32% and 4.64% equity of Tesla and SpaceX respectively. You're feeling greedy, right? Contact us for more details.";
+    let n = 0;
+    let t = 0;
+    let e = 0;
+    let m = 0;
+    let speed = 50;
+    function typing_name_Effect() {
+       // Speed of typing in milliseconds
+      
+      if( n < name.length) {
+        if(messageIsSend === true) {
+          return
+        }
+        nameInput.value += name.charAt(n);
+        n++;
+        console.log(nameInput.value);
+        setTimeout(typing_name_Effect, speed);
+      }
+    }
+    
+     function typing_email_Effect() {
+     
+      
+      if( e < email.length) {
+        if(messageIsSend === true) {
+          return
+        }
+        emailInput.value += email.charAt(e);
+        e++;
+        console.log(emailInput.value);
+        setTimeout(typing_email_Effect, speed);
+      }
+    }
+     function typing_message_Effect() {
+     
+      
+      if( m < message.length) {
+        if(messageIsSend === true) {
+          return
+        }
+        messageInput.value += message.charAt(m);
+        
+        m++;
+        console.log(messageInput.value);
+        setTimeout(typing_message_Effect, speed);
+      }
+    }
+     function typing_title_Effect() {
+      if( t < title.length) {
+        if(messageIsSend === true) {
+          return
+        }
+        titleInput.value += title.charAt(t);
+        t++;
+        console.log(titleInput.value);
+        setTimeout(typing_title_Effect, speed);
+      }
+    }
+    
+    typing_name_Effect();
+    typing_email_Effect();
+    typing_message_Effect();
+    typing_title_Effect();
+
+    sendButton.addEventListener("click", () => {
+      if (nameInput.value && emailInput.value && titleInput.value && messageInput.value) {
+        messageSendContainer.style.display = "flex";
+        console.log(`Name: ${nameInput.value}, Email: ${emailInput.value}, Title: ${titleInput.value}, Message: ${messageInput.value}`);
+        nameInput.value = "";
+        emailInput.value = "";
+        titleInput.value = "";
+        messageInput.value = "";
+        messageIsSend = true;
+        messageSendContainer.style.display = "block";
+        gsap.set(messageSendContainer, { opacity: 0 , y: 50 });
+        gsap.to(messageSendContainer, {
+          opacity: 1,
+          duration: 0.5,
+          y: 0,
+          ease: "power2.out"
+        });
+        setTimeout(() => {
+         
+          
+          gsap.to(messageSendContainer, {
+        opacity: 0,
+        duration: 0.5,
+        y: 50,
+        ease: "power2.out",
+        onComplete: () => {
+          messageSendContainer.style.display = "none";
+          messageIsSend = false;
+        }
+      });
+        }, 3000);
+      } else {
+        alert("Please fill in all fields.");
+      }
+    });
+
+    closeButton.addEventListener("click", () => {
+      gsap.to(messageSendContainer, {
+        opacity: 0,
+        duration: 0.5,
+        y: 50,
+        ease: "power2.out",
+        onComplete: () => {
+          messageSendContainer.style.display = "none";
+          messageIsSend = false;
+        }
+      });
+    });
+
+
+    // Name : Elone Musk
+    // Email : elone@tesla.spaceX.grok
+    // Title : Offer for you stupid man
+    // Message: Your projects are just ash but you portfolio... killer. We offering you 5.32% and 4.64% equity of Tesla and SpaceX respectively. Please contact us for more details.
+    
+  </script>
+
+  <div class="cursor-circle"></div>
+  </div>
+</body>
+</html>

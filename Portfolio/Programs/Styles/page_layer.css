@@ -1,0 +1,71 @@
+.page {
+  min-height: 1vh; 
+  /* padding:  100px 160px ; */
+  /* padding:50px 100px; */
+  box-sizing: border-box;
+}
+
+
+.page-hero {
+  /* background-color: #0d1117; */
+  padding:60px 150px;
+}
+
+.page-quote {
+  /* background-color: #2c2f33; */
+  padding: 10px;
+}
+
+.page-projects {
+  /* background-color: #0d1117; */
+  padding:50px 150px;
+}
+
+.page-skills {
+  /* background-color: #2d3748; */
+  padding:50px 150px;
+}
+
+.page-about {
+  /* background-color: #0d1117; */
+  padding:50px 150px;
+}
+
+.page-contact {
+  /* background-color: #2a2e35; */
+  padding:50px 100px;
+}
+
+.page-footer {
+  /* background-color: #0d1117; */
+  padding:50px 100px;
+}
+
+
+
+
+.page-projects-heading-website{
+  /* background-color: blue; */
+  margin-top: 80px;
+  padding : 0 150px;
+
+}
+.page-smallprojects {
+  /* background-color: #0d1117; */
+  padding: 50px 150px;
+}
+.page-page-contacts {
+  /* background-color: #2a2e35; */
+  padding: 10px 150px;
+  /* margin-top: -20px; */
+}
+
+.page-media-links {
+  /* background-color: #0d1117; */
+  padding: 50px 150px;
+  
+}
+.page-contact-form {
+  /* background-color: #2a2e35; */
+  padding: 100px 150px;
+}

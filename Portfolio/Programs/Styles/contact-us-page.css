@@ -1,0 +1,150 @@
+.section-wrapper {
+  /* max-width: 800px; */
+  display: flex;
+  flex-direction: column;
+  
+}
+.data-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 20px; */
+}
+
+.contact-links{
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  /* color: #e3aaff; */
+  font-size: 14px;
+}
+
+
+
+.twiter-image{
+  width: 24px;
+  height: 24px;
+  /* border-radius: 50%; */
+  margin-right: 10px;
+}
+
+.header-highlight {
+  font-size: 20px;
+  font-weight: bold;
+  color: #c085fd;
+  margin-bottom: 10px;
+}
+
+.subtext-muted {
+  color: #a0a0a0;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.info-message {
+  color: #bdbdbd;
+  max-width: 500px;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.contact-card {
+  border: 1px solid #888;
+  padding: 10px 20px;
+  max-width: 250px;
+}
+
+.card-title {
+  font-size: 13px;
+  color: #dcdcdc;
+  margin-bottom: 5px;
+}
+.icon-img {
+  width: 20px;
+  height: 20px;
+  /* margin-right: 10px; */
+}
+
+.card-data {
+  display: flex;
+  gap: 10px;
+ 
+  align-items: center; 
+  font-size: 13px;
+  color: #aaa;
+}
+.media-linkscontainer {
+  display: flex;
+  flex-direction: column;
+
+}
+.media-links {
+  display: flex;
+  gap: 30px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.close-button {
+  background-color: transparent;
+  border: none;
+  color: #c085fd;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+
+
+.MessageSend {
+   display: none;
+  position: fixed;
+  bottom: 4%;
+  left: 50%;
+  transform: translate(-50%, 0);
+  /* width: 300px; */
+  padding: 10px 20px;
+  background-color: inherit;
+  border: 1px solid #c085fd;
+  color: #c6cbd4;
+  justify-content: center;
+  align-items: center;
+  transform-origin: center;
+  
+}
+.MessageSend-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+ 
+}
+
+.MessageSend-content{
+  display: flex;
+  gap: 20px;
+
+}
+
+
+
+
+
+.Heading,
+.name-input,
+.email-input,
+.title-input,
+.message-input,
+.contact-form button {
+  opacity: 0;
+}
+

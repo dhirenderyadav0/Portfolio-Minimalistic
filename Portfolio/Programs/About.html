@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | About-me</title>
+  <!-- Fonts and Scripts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="Styles/style.css">
+  <link rel="stylesheet" href="Styles/about_section.css">
+  <link rel="stylesheet" href="Styles/footer_section.css">
+  <link rel="stylesheet" href="Styles/page_layer.css">
+  <link rel="stylesheet" href="Styles/nav_section.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="logo">
+      <img class="logo_img_filled" src="/Images/Logo/logo.png" alt="logo not found">
+      <p class="logo-text">Dhirender</p>
+    </div>
+    <ul class="nav-links">
+      <li class="links"><a href="Home.html"><PinkText>#</PinkText>home</li></a>
+      <li class="links"><a href="Project.html"><PinkText>#</PinkText>works</li></a>
+      <li class="links"><a href="About.html"><PinkText>#</PinkText>about-me</li></a>
+      <li class="links"><a href="contacts.html"><PinkText>#</PinkText>contacts</li></a>
+      <li class="dropdown">
+        <p class="dropbtn">EN˅</p>
+        <div class="dropdown-content">
+          <p>EN</p>
+          <p>RU</p>
+          <p>UA</p>
+        </div>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Social Media icons -->
+  <div class="social-media-container">
+    <div class="linecontainer"></div>
+    <div class="medialinks">
+      <img src="/Images/Logo/Discord.svg" alt="" srcset="">
+      <img src="/Images/Logo/Telegram.svg" alt="" srcset="">
+      <img src="/Images/Logo/Twitter.svg" alt="" srcset="">
+    </div>
+  </div>
+
+
+  <!-- About Section -->
+  <div class="skills-page-aboutme">
+    <section class="section-wrapper">
+      <h2><span class="prefix-tag">#</span>skills</h2>
+
+      <div class="skills-container">
+
+        <div class="category-card">
+          <h4 class="category-title">Languages</h4>
+          <p class="category-list">TypeScript Lua<br>Python JavaScript</p>
+        </div>
+
+        <div class="category-card">
+          <h4 class="category-title">Other</h4>
+          <p class="category-list">HTML CSS EJS SCSS<br>REST Jinja</p>
+        </div>
+
+        <div class="category-card">
+          <h4 class="category-title">Tools</h4>
+          <p class="category-list">VSCode Neovim Linux<br>Figma XFCE Arch<br>Git Font Awesome<br>KDE fish</p>
+        </div>
+
+        <div class="category-card">
+          <h4 class="category-title">Databases</h4>
+          <p class="category-list">SQLite PostgreSQL<br>Mongo</p>
+        </div>
+
+        <div class="category-card">
+          <h4 class="category-title">Frameworks</h4>
+          <p class="category-list">React Vue<br>Disnake Discord.js<br>Flask Express.js</p>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer Section -->
+  <div class="page page-footer">
+    <footer class="site-footer">
+      <hr class="footer-line" />
+      <div class="footer-content">
+        <div class="footer-left">
+          <div class="footer-email">
+            <img src="/Images/Logo/Email.svg" alt="email icon" class="icon" />
+            <strong>Dhirender</strong> &nbsp; dhirender@creator.ml
+          </div>
+          <p class="footer-role">Web designer and front-end developer</p>
+        </div>
+        <div class="footer-right">
+          <p class="media-title">Media</p>
+          <div class="media-icons">
+            <img src="/Images/Logo/Github.svg" alt="GitHub" />
+            <img src="/Images/Logo/Figma.svg" alt="Figma" />
+            <img src="/Images/Logo/Discord.svg" alt="Discord" />
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© Copyright 2025. Made by Dhirender</p>
+    </footer>
+  </div>
+
+
+
+  <!-- Scripts -->
+<div class="Script">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="JavaScript/Cursor_effect.js"></script>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Decorative Elements
+      const social_media = gsap.timeline();
+      social_media
+        .set(".linecontainer", { opacity: 0, height: "0px" })
+        .set(".medialinks img", { opacity: 0, scale: 0.8, y: -20 })
+        .to(".linecontainer", {
+          opacity: 1,
+          height: "100px",
+          duration: 1,
+          ease: "power2.out",
+          delay: 0.5
+        })
+        .to(".medialinks img", {
+          opacity: 1,
+          scale: 1,
+          stagger: 0.2,
+          y: 0,
+          duration: 1,
+          ease: "power2.out",
+          delay: -0.5
+        });
+
+      // NAV
+      const navTimeline = gsap.timeline();
+      navTimeline
+        .set([".links", ".dropdown", ".logo"], { opacity: 0, x: -50 })
+        .to([".links", ".dropdown", ".logo"], {
+          x: 0,
+          opacity: 1,
+          duration: 1,
+          delay: 0.3,
+          stagger: 0.2,
+          ease: "power2.out"
+        });
+
+      // Skills visuals (optional section)
+      const skillsTimeline = gsap.timeline({
+        scrollTrigger: {
+          trigger: ".skills-section",
+          start: "top 90%",
+        }
+      });
+
+      skillsTimeline
+        .set(".section-wrapper h2 ", { opacity: 0, x: -20 })
+        .set(".skills-title h2", { opacity: 0, x: -20 })
+        .set(".skills-title .line", { flex: "0" })
+        .set([".skills-visuals .box", ".skills-visuals .skill-box-logo", ".skills-visuals .dots_holder"], {
+          opacity: 0,
+          scale: 0.8
+        })
+        .set("skills-page-aboutme h2", { opacity: 0, x: -20 })
+        .to("section-wrapper h2" , {opacity:1, x:0})
+        .to(".skills-title h2", { opacity: 1, x: 0, duration: 1 })
+        .to(".skills-title .line", { flex: "1", duration: 1 }, "<0.2")
+        .to(".skills-page-aboutme h2", { opacity: 1, x: 0, duration: 1 }, "<0.2")
+        .to(".skills-visuals .large, .skills-visuals .small", { opacity: 1, scale: 1, duration: 1 }, "<0.3")
+        .to(".skill-box", { opacity: 1, y: 0, duration: 1, stagger: 0.3 }, "<0.2")
+        .to(".skills-visuals .skill-box-logo", { opacity: 1, scale: 1, duration: 1 }, "<0.2")
+        .to(".skills-visuals .dots_holder", { opacity: 1, scale: 1, duration: 1, stagger: 0.2 }, "<0.2");
+
+      // Skills categories animation
+      const skillsSectionTimeline = gsap.timeline({
+        scrollTrigger: {
+          trigger: ".skills-page-aboutme",
+          start: "top 90%",
+        }
+      });
+
+      skillsSectionTimeline
+        .set(".skills-title h2", { opacity: 0, x: -20 })
+        .set(".skills-title .prefix-tag", { opacity: 0, x: -20 })
+        .set(".skills-container .category-card", { opacity: 0, y: 20 })
+        .to(".skills-title h2", { opacity: 1, x: 0, duration: 1 })
+        .to(".skills-title .prefix-tag", { opacity: 1, x: 0, duration: 1 }, "<0.2")
+        .to(".skills-container .category-card", {
+          opacity: 1,
+          y: 0,
+          duration: 1,
+          stagger: 0.3
+        }, "<0.2");
+
+      // Footer animation
+      const footerTimeline = gsap.timeline({
+        scrollTrigger: {
+          trigger: ".site-footer",
+          start: "top bottom",
+        }
+      });
+
+      footerTimeline
+        .set([".footer-content", ".footer-left", ".footer-right", ".copyright"], {
+          opacity: 0,
+          x: -20
+        })
+        .to(".footer-content", { opacity: 1, x: 0, duration: 1 })
+        .to(".footer-left", { opacity: 1, x: 0, duration: 1 }, "<0.2")
+        .to(".footer-right", { opacity: 1, x: 0, duration: 1 }, "<0.2")
+        .to(".copyright", { opacity: 1, x: 0, duration: 1 }, "<0.2");
+    });
+  </script>
+
+
+  <!-- others -->
+  <div class="cursor-circle"></div>
+  </div>
+</body>
+</html>

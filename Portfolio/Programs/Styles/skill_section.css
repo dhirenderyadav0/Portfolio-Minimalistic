@@ -1,0 +1,153 @@
+
+.skills-section {
+  /* max-width: 1200px; */
+  margin: auto;
+}
+
+.skills-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.skills-title h2 {
+  font-size: 1.5rem;
+  margin-right: 10px;
+} 
+
+
+.hash {
+  color: #c085fd;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  width: 100px;
+  background-color: #c085fd;
+}
+
+
+/* Content layout */
+.skills-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+ 
+}
+
+/* Left visuals */
+.skills-visuals {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-content: flex-start;
+  min-width: 200px;
+   /* border: 1px solid #ABB2BF; */
+}
+
+/* Dot grid */
+.dots {
+  width: 40px;
+  height: 40px;
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 6px 6px;
+  background-repeat: repeat;
+}
+
+/* Boxes */
+.box {
+  border: 1px solid #c085fd;
+}
+
+.box.large {
+  width:120px;
+  height: 80px;
+}
+.box.large.top-right {
+  position: absolute;
+  top: 0;
+  right: 30%;
+}
+
+.box.small.bottom-right {
+  position: absolute;
+  bottom: 0%;
+  right: 16%;
+}
+.box.small {
+  width: 40px;
+  height: 80px;
+}
+
+.dots-right {
+  margin-left: auto;
+}
+
+/* Linked boxes */
+.linked-boxes {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.linked-boxes .square {
+  position: absolu  te;
+  border: 1px solid #c085fd;
+}
+
+.square.one {
+  width: 40px;
+  height: 40px;
+  top: 0;
+  left: 0;
+}
+
+.square.two {
+  width: 40px;
+  height: 40px;
+  bottom: 0;
+  right: 0;
+}
+
+/* Skills grid */
+.skills-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px ;
+  margin-top: 40px;
+}
+.skill-box-logo {
+  position: absolute;
+  bottom: 25%;
+  left: 25%;
+}
+
+.skill-box {
+    height: 80px;
+  border: 1px solid #ABB2BF;
+  padding: 10px 12px;
+  background-color: #25262e;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+.skill-box h4 {
+  margin: 0 0 6px 0;
+  font-weight: bold;
+  color: white;
+  font-size: 0.9rem;
+}
+.skill_elements-dots{
+    position: absolute;
+    top: 60%;
+    left: 50%;
+}
+.skill_elements-dots_2{
+    position: absolute;
+    top: 4%;
+    left: 16%;
+}

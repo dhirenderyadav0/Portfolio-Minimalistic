@@ -1,0 +1,273 @@
+
+/* Background color - #282C33 */
+/* Grey #ABB2BF */
+/* White #FFFFFF */
+/* Purple #C778DD */
+
+
+/* -------------------- */
+/*      RESET & BASE    */
+/* -------------------- */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Fira Code', monospace;
+  background-color: #282C33;
+  color: #FFFFFF;
+}
+
+
+/* -------------------- */
+/*      CURSOR STYLES   */
+/* -------------------- */
+
+.cursor-circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #c085fd;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+}
+
+
+
+/* -------------------- */
+/*      SECTION TITLES  */
+/* -------------------- */
+.section-title-h2,
+.section-wrapper h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+
+/* -------------------- */
+/*      SKILLS          */
+/* -------------------- */
+.skill-inline {
+  display: flex;
+}
+
+.skills-container {
+  display: flex;
+  gap: 20px;
+}
+
+.category-card {
+  border: 1px solid #444;
+  padding: 16px;
+  background-color: #25262e;
+  min-width: 150px;
+}
+
+.category-title {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #d3d3d3;
+}
+
+.category-list {
+  font-size: 13px;
+  color: #c5c5c5;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.skills-page-aboutme {
+  padding: 50px 10px;
+  justify-content: center;
+  display: flex;
+}
+
+
+/* -------------------- */
+/*      DOTS & LINES    */
+/* -------------------- */
+.dot-matrix {
+  display: grid;
+  grid-template-columns: repeat(5, 20px);
+  grid-template-rows: repeat(5, 20px);
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  background-color: #ccc;
+  border-radius: 50%;
+}
+
+.project-home-lines {
+  content: "";
+  width: 2px;
+  height: 20px;
+  background-color: #C5C5C5;
+  position: absolute;
+  top: 0;
+}
+
+.linecontainer {
+  opacity: 0;
+  height: 0px;
+  content: "";
+  width: 2px;
+  height: 120px;
+  background-color: #c5c5c5;
+}
+
+
+/* -------------------- */
+/*      HERO & PROJECTS */
+/* -------------------- */
+.hero-text h1,
+.hero-text p,
+.contact-btn,
+.avatar,
+.dot,
+.status-box,
+.square-boxes,
+.headingcontainer,
+.subtext-muted,
+.info-message,
+.card-container,
+#media-links,
+.media-links,
+.contact-links,
+.medialinks img,
+#projects-title,
+.projects-title h2,
+.projects-title .line,
+.project_container {
+  opacity: 0;
+}
+
+
+
+/* -------------------- */
+/*      ELEMENTS        */
+/* -------------------- */
+.wireFrameCube {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #ABB2BF;
+  position: absolute;
+}
+
+.wireFrameRectangle {
+  width: 140px;
+  height: 80px;
+  border: 1px solid #ABB2BF;
+  position: absolute;
+}
+
+
+/* -------------------- */
+/*      QUOTE BOX       */
+/* -------------------- */
+.quote-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 80px 0;
+}
+
+.quote-box {
+  position: relative;
+  border: 1px solid #ccc;
+  padding: 32px 20px 40px 32px;
+  width: fit-content;
+  max-width: 600px;
+}
+
+.quote-symbol-top {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 24px;
+  color: #ccc;
+}
+
+.quote-author-box {
+  position: absolute;
+  right: 0;
+  bottom: -40px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+}
+
+.quote-symbol.bottom {
+  font-size: 20px;
+  color: #ccc;
+  margin-right: 8px;
+}
+
+.author {
+  margin: 0;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+
+/* -------------------- */
+/*      SOCIAL MEDIA    */
+/* -------------------- */
+.social-media-container {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  top: 0%;
+  left: 2%;
+}
+
+.medialinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+
+/* -------------------- */
+/*      UTILITY CLASSES */
+/* -------------------- */
+.unselected_image {
+  pointer-events: none;
+}
+
+.border-grey {
+  border: 1px solid #ABB2BF;
+}
+
+.padding_left_right_25 {
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+PinkText {
+  color: #c085fd;
+}
+
+GreyText {
+  color: #ABB2BF;
+}
+
+.prefix-tag {
+  color: #c085fd;
+}

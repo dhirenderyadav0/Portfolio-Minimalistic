@@ -1,0 +1,125 @@
+.projects-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.project_container {
+    width: 330px;
+    background-color: #25262e;
+    border: 1px solid #ABB2BF;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.project_container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 1px solid grey;
+}
+
+.language_use {
+    padding: 4px 15px;
+    font-size: 0.8rem;
+    color: #cbd5e1;
+}
+
+.detail {
+    border-top: 1px solid grey;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.project_name {
+    font-size: 1.1rem;
+    margin: 0;
+    color: #ffffff;
+}
+
+.detail p {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    margin: 0;
+}
+
+.buttons_link {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.clickable-purple,
+.clickable-grey {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    background-color: transparent;
+    color: white;
+    border: 1px solid;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.clickable-purple {
+    border-color: #c085fd;
+}
+
+.clickable-grey {
+    border-color: #ABB2BF;
+}
+
+.clickable-purple:hover {
+    background-color: #c085fd;
+    color: #1e1f26;
+}
+
+.clickable-grey:hover {
+    background-color: #ffffff;
+    color: #1e1f26;
+}
+
+/* Updated Section Header */
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+
+.section-header h2 {
+    font-size: 1.5rem;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.section-header .hashtag {
+    color: #c085fd;
+}
+
+.section-header .lines {
+   
+    width: 100px;
+    height: 2px;
+    background-color: #c085fd;
+    margin: 0 10px
+}
+
+.section-header a {
+    color: white;
+    font-size: 0.9rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.section-header a:hover {
+    color: #c085fd;
+}

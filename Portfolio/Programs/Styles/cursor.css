@@ -1,0 +1,29 @@
+.actionable {
+  padding: 20px 40px;
+  background-color: #c085fd;
+  border-radius: 8px;
+  position: absolute;
+  top: 40%;
+  left: 40%;
+  cursor: none;
+  z-index: 2;
+}
+
+.circle {
+  position: fixed;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: rgba(192, 133, 253, 0.1);
+  border: 1px solid #c085fd;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.2s, border-color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c085fd;
+  font-size: 14px;
+  font-weight: bold;
+  z-index: 1000;
+}
